@@ -1,0 +1,17 @@
+name: An idea
+description: A new game, block or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public.** Please leave out children's names and photos. Saved project files contain their pictures, so check before attaching one."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who is it for, and what would it help them do or learn?

@@ -1,0 +1,56 @@
+name: Something is broken
+description: A game or the editor didn't do what it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public.** Please leave out children's names and photos. Saved project files contain their pictures, so check before attaching one."
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      options:
+        - The editor itself
+        - Robot Gates
+        - Slidey Pics
+        - Ice Yard
+        - Bot Steps
+        - Rally Cage
+        - Penalty Pitch
+        - Scoot Loop
+        - Splash Fleet
+        - Hop Scales
+        - Five Wires
+        - Mouse Notes
+        - Sharp Echidna
+        - Wooden Fingers
+        - A game I made
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: "1. Opened Rally Cage  2. Pressed Run  3. ..."
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you using it?
+      options: [On itch.io, The offline download, A saved cart in PICO-8, A saved cart in another app]
+    validations:
+      required: true
+  - type: textarea
+    id: technical
+    attributes:
+      label: Technical data
+      description: In FemtoBlock, open the game that went wrong, press "Technical data for a bug report" below the code, and paste here. No names, words or pictures from the game are in it. If you can't, write your device, browser and FemtoBlock version.
+      placeholder: "FemtoBlock 1.0 ..."
+      render: text
+    validations:
+      required: true

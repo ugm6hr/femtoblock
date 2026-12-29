@@ -1,0 +1,35 @@
+name: Share a game pack
+description: You made a pack and want others to have it
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public.** Please leave out children's names and photos. Saved project files contain their pictures, so check before attaching one."
+  - type: input
+    id: name
+    attributes:
+      label: Name of the pack
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What is it, and where can we get it?
+      description: Add a link, or attach the file as a .zip.
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence
+      placeholder: CC0
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you send it
+      options:
+        - label: I made this, or I'm allowed to share everything in it.
+          required: true
+        - label: Players can use anything in the games they export, for any purpose.
+          required: true
