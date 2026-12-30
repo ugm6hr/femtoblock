@@ -7,7 +7,7 @@ This repository doesn't contain the app's source. It has:
 - **`docs/`**: the website at https://ugm6hr.github.io/femtoblock
 - **[Issues](https://github.com/ugm6hr/femtoblock/issues/new/choose)**: bug reports, game ideas and new packs
 
-The full source is in the "Everything, for tinkerers" download on itch.io, under the MIT licence.
+The download on itch.io includes the full source, under the MIT licence.
 
 **Please keep it private:** issues are public. Leave out children's names and photos. Saved project files contain their pictures, so check before attaching one.
 
